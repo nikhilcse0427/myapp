@@ -19,9 +19,8 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body>
+        <p className="text-[88px] text-blue font-bold">Kya be Next.Js kya haal hai tera</p>
         {children}
       </body>
     </html>
